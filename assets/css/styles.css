@@ -366,11 +366,17 @@ ol {
   top: 0;
   z-index: 100;
   background: var(--color-header-bg);
-  transition: box-shadow var(--t-fast);
+  transition: transform 320ms var(--ease), box-shadow var(--t-fast);
 }
 
 .site-header.is-scrolled {
   box-shadow: var(--shadow-header);
+}
+
+.site-header.is-hidden {
+  transform: translateY(-100%);
+  box-shadow: none;
+  pointer-events: none;
 }
 
 .site-header__inner {

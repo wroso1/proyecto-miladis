@@ -142,16 +142,51 @@
 
   function initHeader() {
     const header = document.querySelector(".site-header");
-    if (header) {
-      const onScroll = function () {
-        header.classList.toggle("is-scrolled", window.scrollY > 8);
-      };
-      onScroll();
-      window.addEventListener("scroll", onScroll, { passive: true });
-    }
-
     const toggle = document.querySelector(".nav-toggle");
     const panel = document.getElementById("mobile-nav");
+    let lastY = window.scrollY || 0;
+
+    function mostrarCabecera() {
+      if (header) header.classList.remove("is-hidden");
+    }
+
+    if (header) {
+      let ticking = false;
+
+      const update = function () {
+        const y = window.scrollY || 0;
+        const diff = y - lastY;
+        header.classList.toggle("is-scrolled", y > 8);
+
+        if (document.body.classList.contains("menu-open") || header.contains(document.activeElement)) {
+          mostrarCabecera();
+          lastY = y;
+        } else {
+          const limite = (header.offsetHeight || 76) + 16;
+          if (y <= limite) {
+            mostrarCabecera();
+            lastY = y;
+          } else if (Math.abs(diff) >= 6) {
+            if (diff > 0) header.classList.add("is-hidden");
+            else mostrarCabecera();
+            lastY = y;
+          }
+        }
+        ticking = false;
+      };
+
+      const onScroll = function () {
+        if (ticking) return;
+        ticking = true;
+        const frame = window.requestAnimationFrame || function (cb) { return window.setTimeout(cb, 16); };
+        frame(update);
+      };
+
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      window.addEventListener("scroll", onScroll, { passive: true });
+      header.addEventListener("focusin", mostrarCabecera);
+    }
+
     if (!toggle || !panel) return;
 
     function setOpen(open) {
@@ -159,6 +194,10 @@
       toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
       panel.hidden = !open;
       document.body.classList.toggle("menu-open", open);
+      if (open) {
+        mostrarCabecera();
+        lastY = window.scrollY || 0;
+      }
     }
 
     toggle.addEventListener("click", function () {

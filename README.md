@@ -111,6 +111,7 @@ Para usar un dominio propio, agrégalo en GitHub: **Settings → Pages → Custo
 ## Detalles que ya están resueltos
 
 - Diseño adaptable a móvil, tableta y escritorio, con menú móvil accesible y cabecera clara en azul cielo pastel.
+- Cabecera que se oculta al bajar y reaparece al subir, con transición suave. Se mantiene visible cuando el foco está en ella o el menú móvil está abierto, y respeta la preferencia de movimiento reducido.
 - Buscador que conserva los filtros en la URL (`propiedades.html?operacion=venta&zona=laureles&tipo=Apartamento`), con chips para quitar filtros y botón para limpiar.
 - Favoritos guardados en el navegador: el corazón de cada tarjeta y el filtro «Guardados» funcionan sin cuenta.
 - Ficha con galería y visor de fotos con teclado (flechas y Escape), especificaciones, características, mapa de OpenStreetMap y similares.
