@@ -468,7 +468,6 @@
 
   function initHome() {
     const radios = document.querySelectorAll('#hero-search input[name="operacion"]');
-    const count = document.querySelector("[data-search-count]");
     const selectPrecio = document.getElementById("s-precio");
 
     function precioDeOperacion() {
@@ -481,10 +480,6 @@
           return '<option value="' + r.maximo + '">' + esc(r.etiqueta) + "</option>";
         }).join("");
         selectPrecio.value = rangos.some(function (r) { return String(r.maximo) === anterior; }) ? anterior : "";
-      }
-      if (count) {
-        const total = PROPS.filter(function (p) { return p.operacion === op; }).length;
-        count.textContent = total + " " + (total === 1 ? "inmueble en " : "inmuebles en ") + (op === "venta" ? "venta" : "arriendo");
       }
     }
 

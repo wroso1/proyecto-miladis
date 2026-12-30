@@ -9,7 +9,7 @@ Sitio web de venta y arriendo de inmuebles hecho con HTML, CSS y JavaScript, sin
 
 | Página | Para qué sirve |
 | --- | --- |
-| `index.html` | Portada: buscador, zonas, inmuebles destacados, valoración de inmuebles y guías de barrio. |
+| `index.html` | Portada: buscador, zonas, inmuebles destacados y valoración de inmuebles. |
 | `propiedades.html` | Catálogo con filtros en vivo por operación, zona, tipo, habitaciones, precio y texto; orden, paginación y guardados. |
 | `propiedad.html?id=TLI-101` | Ficha del inmueble: galería con visor, características, ficha técnica, mapa, formulario de contacto e inmuebles similares. |
 | `vender.html` | Landing para propietarios: formulario de valoración, proceso en cuatro pasos y preguntas frecuentes. |
