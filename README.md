@@ -1,6 +1,6 @@
 # Tu Lado Inmobiliario · sitio web inmobiliario
 
-Sitio web de venta y arriendo de inmuebles hecho con HTML, CSS y JavaScript, sin dependencias ni paso de compilación. Toma la dirección visual de portales inmobiliarios editoriales como [revista.maxibienes.com](https://revista.maxibienes.com/): buscador protagonista sobre fotografía de Medellín, navegación por zonas y tarjetas limpias. La identidad negro y dorado y el logotipo son de **Tu Lado Inmobiliario**; los textos, los inmuebles y las fotografías son de demostración.
+Sitio web de venta y arriendo de inmuebles hecho con HTML, CSS y JavaScript, sin dependencias ni paso de compilación. Toma la dirección visual de portales inmobiliarios editoriales como [revista.maxibienes.com](https://revista.maxibienes.com/): buscador protagonista sobre fotografía de Medellín, navegación por zonas y tarjetas limpias. La identidad azul cielo pastel y el logotipo son de **Tu Lado Inmobiliario**; el dorado queda reservado únicamente al logotipo. Los textos, los inmuebles y las fotografías son de demostración.
 
 - **Sitio publicado:** [wroso1.github.io/proyecto-miladis](https://wroso1.github.io/proyecto-miladis/)
 - **Repositorio:** [github.com/wroso1/proyecto-miladis](https://github.com/wroso1/proyecto-miladis)
@@ -91,7 +91,7 @@ Todo el catálogo vive en ese archivo. Para publicar un inmueble nuevo copia un 
 
 - Los textos de las páginas están directamente en cada `.html`.
 - Las fotografías son de demostración: reemplaza los archivos por fotos propias de los inmuebles, conservando los nombres, o cambia las rutas en `data.js`. Recuerda actualizar (o borrar) la página de créditos.
-- Los colores, tipografías, radios y sombras están como tokens al inicio de `assets/css/styles.css`. Cambia los dorados y negros en `:root` y se actualiza todo el sitio.
+- Los colores, tipografías, radios y sombras están como tokens al inicio de `assets/css/styles.css`. Cambia los tonos de azul cielo, texto y líneas en `:root` y se actualiza todo el sitio. El dorado solo está dentro del archivo del logotipo.
 - Las fuentes (Plus Jakarta Sans e Inter) están descargadas en `assets/fonts/`; el sitio no depende de Google Fonts en tiempo de ejecución.
 
 ## Publicación en GitHub Pages
@@ -110,7 +110,7 @@ Para usar un dominio propio, agrégalo en GitHub: **Settings → Pages → Custo
 
 ## Detalles que ya están resueltos
 
-- Diseño adaptable a móvil, tableta y escritorio, con menú móvil accesible y cabecera oscura coherente con el logo.
+- Diseño adaptable a móvil, tableta y escritorio, con menú móvil accesible y cabecera clara en azul cielo pastel.
 - Buscador que conserva los filtros en la URL (`propiedades.html?operacion=venta&zona=laureles&tipo=Apartamento`), con chips para quitar filtros y botón para limpiar.
 - Favoritos guardados en el navegador: el corazón de cada tarjeta y el filtro «Guardados» funcionan sin cuenta.
 - Ficha con galería y visor de fotos con teclado (flechas y Escape), especificaciones, características, mapa de OpenStreetMap y similares.
