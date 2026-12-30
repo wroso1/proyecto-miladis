@@ -1,14 +1,14 @@
-/* umbral · comportamiento del sitio
+/* Tu Lado Inmobiliario · comportamiento del sitio
    Sin dependencias. Buscador, listado, detalle, favoritos y formularios. */
 (function () {
   "use strict";
 
-  const CFG = window.UMBRAL || {};
-  const DATA = window.UMBRAL_DATA || { propiedades: [], zonas: [], rangosPrecio: { venta: [], arriendo: [] } };
+  const CFG = window.TULADO || {};
+  const DATA = window.TULADO_DATA || { propiedades: [], zonas: [], rangosPrecio: { venta: [], arriendo: [] } };
   const PROPS = Array.isArray(DATA.propiedades) ? DATA.propiedades : [];
   const ZONAS = Array.isArray(DATA.zonas) ? DATA.zonas : [];
-  const FAV_KEY = "umbral:favoritos";
-  const LEADS_KEY = "umbral:solicitudes";
+  const FAV_KEY = "tulado:favoritos";
+  const LEADS_KEY = "tulado:solicitudes";
   const POR_PAGINA = 9;
   const nf = new Intl.NumberFormat("es-CO", { maximumFractionDigits: 0 });
 
@@ -118,7 +118,7 @@
     else lista.push(id);
     escribirFavoritos(lista);
     sincronizarFavoritos();
-    document.dispatchEvent(new CustomEvent("umbral:favoritos"));
+    document.dispatchEvent(new CustomEvent("tulado:favoritos"));
   }
 
   function sincronizarFavoritos() {
@@ -291,7 +291,7 @@
     const w = digits(CFG.whatsapp);
 
     if (w) {
-      const lineas = ["Hola, equipo Umbral."];
+      const lineas = ["Hola, equipo de Tu Lado Inmobiliario."];
       if (tipoForm === "inmueble" && inmueble) lineas.push("Me interesa el inmueble " + inmueble + ".");
       if (tipoForm === "vender") lineas.push("Quiero solicitar la valoración de mi inmueble.");
       Object.keys(datos).forEach(function (clave) {
@@ -306,7 +306,7 @@
     }
 
     form.reset();
-    form.dispatchEvent(new CustomEvent("umbral:enviado"));
+    form.dispatchEvent(new CustomEvent("tulado:enviado"));
   }
 
   /* ------------------------------------------------------------------ */
@@ -788,7 +788,7 @@
       });
     }
 
-    document.addEventListener("umbral:favoritos", function () {
+    document.addEventListener("tulado:favoritos", function () {
       render();
     });
 
@@ -808,7 +808,7 @@
     const p = getProp(id);
 
     if (!p) {
-      document.title = "Inmueble no encontrado | Umbral";
+      document.title = "Inmueble no encontrado | Tu Lado Inmobiliario";
       const meta = document.querySelector('meta[name="description"]');
       if (meta) meta.setAttribute("content", "El inmueble que buscabas no está disponible. Explora otras propiedades en venta y arriendo en Medellín y Antioquia.");
       root.innerHTML =
@@ -888,7 +888,7 @@
 
     const mensajeBase = "Hola, me interesa el inmueble " + p.id + ": " + p.titulo + " en " + p.zona + ", " + p.ciudad + ". ¿Podemos agendar una visita?";
 
-    document.title = p.titulo + " en " + p.zona + " | Umbral";
+    document.title = p.titulo + " en " + p.zona + " | Tu Lado Inmobiliario";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
       meta.setAttribute("content", p.titulo + " en " + p.zona + ", " + p.ciudad + ". " + (operacion === "venta" ? "Venta" : "Arriendo") + " de " + p.tipo.toLowerCase() + ": " + p.habitaciones + " habitaciones, " + p.banos + " baños, " + p.area + " m². " + money(p.precio) + (operacion === "arriendo" ? " al mes." : "."));

@@ -1,5 +1,5 @@
-/* umbral · sistema visual
-   Azul noche y rojo de marca, tipografía Plus Jakarta Sans + Inter.
+/* Tu Lado Inmobiliario · sistema visual
+   Negro y oro de marca, tipografía Plus Jakarta Sans + Inter.
    Todos los colores y fuentes viven como tokens en :root. */
 
 @font-face {
@@ -20,24 +20,27 @@
 
 :root {
   /* color */
-  --color-ink: #0d192d;
-  --color-navy: #15213b;
-  --color-navy-deep: #0b1526;
-  --color-navy-soft: #263a5e;
-  --color-red: #d9232e;
-  --color-red-dark: #b01822;
-  --color-red-bright: #ff8087;
-  --color-red-tint: #fdeff0;
+  --color-ink: #17130d;
+  --color-navy: #1a160f;
+  --color-navy-deep: #000000;
+  --color-navy-soft: #3a3328;
+  --color-red: #8f6a1f;
+  --color-red-dark: #6f5114;
+  --color-red-bright: #f2d58f;
+  --color-red-tint: #fbf4e3;
+  --color-gold: #d4af57;
+  --color-gold-strong: #b9913c;
+  --color-on-gold: #14110a;
   --color-paper: #ffffff;
-  --color-mist: #f2f5f8;
-  --color-mist-strong: #e7edf3;
-  --color-line: #dfe6ee;
-  --color-line-strong: #c7d1dd;
-  --color-muted: #55627a;
-  --color-muted-soft: #8a97ab;
+  --color-mist: #f8f6f1;
+  --color-mist-strong: #ede8dd;
+  --color-line: #e8e2d7;
+  --color-line-strong: #cfc6b5;
+  --color-muted: #6a6254;
+  --color-muted-soft: #7f7565;
   --color-on-dark: #ffffff;
-  --color-on-dark-soft: #c4cfdf;
-  --color-focus: #1d5fd0;
+  --color-on-dark-soft: #d9cfbb;
+  --color-focus: #2f6dcf;
   --color-success: #0b6e4f;
   --color-success-tint: #e8f6f0;
   --color-warning: #6f4b00;
@@ -54,29 +57,30 @@
   --color-paper-30: rgba(255, 255, 255, 0.3);
   --color-paper-16: rgba(255, 255, 255, 0.16);
   --color-paper-10: rgba(255, 255, 255, 0.1);
-  --color-ink-05: rgba(13, 25, 45, 0.05);
-  --color-ink-08: rgba(13, 25, 45, 0.08);
-  --color-ink-16: rgba(13, 25, 45, 0.16);
-  --color-ink-45: rgba(13, 25, 45, 0.45);
-  --color-red-ring: rgba(217, 35, 46, 0.18);
-  --color-red-shadow: rgba(217, 35, 46, 0.28);
-  --color-navy-shadow: rgba(8, 16, 30, 0.32);
-  --color-backdrop: rgba(5, 10, 19, 0.86);
+  --color-header-bg: #000000;
+  --color-ink-05: rgba(23, 19, 13, 0.05);
+  --color-ink-08: rgba(23, 19, 13, 0.08);
+  --color-ink-16: rgba(23, 19, 13, 0.16);
+  --color-ink-45: rgba(23, 19, 13, 0.45);
+  --color-red-ring: rgba(212, 175, 87, 0.3);
+  --color-red-shadow: rgba(185, 145, 60, 0.35);
+  --color-navy-shadow: rgba(0, 0, 0, 0.4);
+  --color-backdrop: rgba(0, 0, 0, 0.88);
 
   /* degradados y capas */
-  --overlay-hero: linear-gradient(96deg, rgba(8, 16, 30, 0.97) 0%, rgba(8, 16, 30, 0.9) 30%, rgba(8, 16, 30, 0.58) 57%, rgba(8, 16, 30, 0.2) 100%);
-  --overlay-hero-mobile: linear-gradient(180deg, rgba(8, 16, 30, 0.93) 0%, rgba(8, 16, 30, 0.8) 100%);
-  --overlay-zone: linear-gradient(180deg, rgba(8, 16, 30, 0) 30%, rgba(8, 16, 30, 0.88) 100%);
-  --overlay-page: linear-gradient(94deg, rgba(8, 16, 30, 0.97) 0%, rgba(8, 16, 30, 0.86) 48%, rgba(8, 16, 30, 0.36) 100%);
-  --overlay-page-mobile: linear-gradient(180deg, rgba(8, 16, 30, 0.92) 0%, rgba(8, 16, 30, 0.8) 100%);
-  --overlay-sell: linear-gradient(270deg, rgba(8, 16, 30, 0) 25%, rgba(8, 16, 30, 0.65) 100%);
+  --overlay-hero: linear-gradient(96deg, rgba(5, 5, 5, 0.97) 0%, rgba(5, 5, 5, 0.9) 30%, rgba(5, 5, 5, 0.58) 57%, rgba(5, 5, 5, 0.2) 100%);
+  --overlay-hero-mobile: linear-gradient(180deg, rgba(5, 5, 5, 0.93) 0%, rgba(5, 5, 5, 0.8) 100%);
+  --overlay-zone: linear-gradient(180deg, rgba(5, 5, 5, 0) 30%, rgba(5, 5, 5, 0.88) 100%);
+  --overlay-page: linear-gradient(94deg, rgba(5, 5, 5, 0.97) 0%, rgba(5, 5, 5, 0.86) 48%, rgba(5, 5, 5, 0.36) 100%);
+  --overlay-page-mobile: linear-gradient(180deg, rgba(5, 5, 5, 0.92) 0%, rgba(5, 5, 5, 0.8) 100%);
+  --overlay-sell: linear-gradient(270deg, rgba(5, 5, 5, 0) 25%, rgba(5, 5, 5, 0.65) 100%);
 
   /* sombras */
-  --shadow-sm: 0 2px 10px rgba(11, 21, 38, 0.06);
-  --shadow-md: 0 16px 44px rgba(11, 21, 38, 0.12);
-  --shadow-lg: 0 28px 80px rgba(8, 16, 30, 0.32);
-  --shadow-search: 0 24px 60px rgba(8, 16, 30, 0.35);
-  --shadow-header: 0 10px 30px rgba(11, 21, 38, 0.1);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 16px 44px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 28px 80px rgba(0, 0, 0, 0.32);
+  --shadow-search: 0 24px 60px rgba(0, 0, 0, 0.35);
+  --shadow-header: 0 10px 30px rgba(0, 0, 0, 0.2);
 
   /* tipografía */
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -87,7 +91,7 @@
   --container: 1240px;
   --gutter: clamp(1.15rem, 4vw, 2.5rem);
   --section-y: clamp(3.75rem, 8vw, 6.25rem);
-  --header-h: 76px;
+  --header-h: 84px;
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -312,13 +316,13 @@ ol {
 }
 
 .btn--primary {
-  background: var(--color-red);
-  color: var(--color-on-dark);
+  background: var(--color-gold);
+  color: var(--color-on-gold);
   box-shadow: 0 10px 24px var(--color-red-shadow);
 }
 
 .btn--primary:hover {
-  background: var(--color-red-dark);
+  background: var(--color-gold-strong);
 }
 
 .btn--outline {
@@ -394,10 +398,8 @@ ol {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--color-paper-96);
-  border-bottom: 1px solid var(--color-line);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+  background: var(--color-header-bg);
+  border-bottom: 1px solid var(--color-paper-16);
   transition: box-shadow var(--t-fast);
 }
 
@@ -416,36 +418,13 @@ ol {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
   flex-shrink: 0;
 }
 
-.brand__mark {
-  width: 34px;
-  height: 34px;
-  color: var(--color-red);
-}
-
-.brand__text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-
-.brand__name {
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  color: var(--color-navy);
-}
-
-.brand__tag {
-  margin-top: 0.3rem;
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  color: var(--color-muted);
+.brand__logo {
+  width: auto;
+  height: 58px;
+  border-radius: 6px;
 }
 
 .main-nav {
@@ -464,7 +443,7 @@ ol {
   padding-block: 0.4rem;
   font-size: 0.94rem;
   font-weight: 600;
-  color: var(--color-navy);
+  color: var(--color-on-dark);
   transition: color var(--t-fast);
 }
 
@@ -476,14 +455,14 @@ ol {
   bottom: 0;
   height: 2px;
   border-radius: 2px;
-  background: var(--color-red);
+  background: var(--color-red-bright);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform var(--t-fast);
 }
 
 .main-nav a:hover {
-  color: var(--color-red);
+  color: var(--color-red-bright);
 }
 
 .main-nav a:hover::after,
@@ -493,7 +472,7 @@ ol {
 
 .main-nav a[aria-current="page"],
 .main-nav a.is-active {
-  color: var(--color-red);
+  color: var(--color-red-bright);
 }
 
 .header-cta {
@@ -506,16 +485,16 @@ ol {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--color-line);
+  border: 1px solid var(--color-paper-30);
   border-radius: 12px;
-  background: var(--color-paper);
-  color: var(--color-navy);
+  background: transparent;
+  color: var(--color-on-dark);
   transition: border-color var(--t-fast), background-color var(--t-fast);
 }
 
 .nav-toggle:hover {
-  border-color: var(--color-line-strong);
-  background: var(--color-mist);
+  border-color: var(--color-paper-70);
+  background: var(--color-paper-10);
 }
 
 .nav-toggle .icon-close {
@@ -743,8 +722,8 @@ ol {
 }
 
 .segment input:checked + span {
-  background: var(--color-red);
-  color: var(--color-on-dark);
+  background: var(--color-gold);
+  color: var(--color-on-gold);
   box-shadow: 0 6px 16px var(--color-red-shadow);
 }
 
@@ -876,11 +855,11 @@ ol {
   min-height: 50px;
   padding-inline: 1.45rem;
   border-radius: var(--radius-sm);
-  background: var(--color-red);
+  background: var(--color-gold);
 }
 
 .search-submit:hover {
-  background: var(--color-red-dark);
+  background: var(--color-gold-strong);
 }
 
 .quick-links {
@@ -1475,12 +1454,10 @@ ol {
   padding-block: clamp(2.5rem, 5vw, 3.75rem);
 }
 
-.footer-brand .brand__name {
-  color: var(--color-on-dark);
-}
-
-.footer-brand .brand__tag {
-  color: var(--color-on-dark-soft);
+.footer-brand .brand__logo {
+  width: min(100%, 248px);
+  height: auto;
+  border-radius: 8px;
 }
 
 .footer-brand__desc {
@@ -2957,16 +2934,11 @@ ol {
 
 @media (max-width: 760px) {
   :root {
-    --header-h: 68px;
+    --header-h: 72px;
   }
 
-  .brand__mark {
-    width: 30px;
-    height: 30px;
-  }
-
-  .brand__name {
-    font-size: 1.35rem;
+  .brand__logo {
+    height: 52px;
   }
 
   .hero__media img {

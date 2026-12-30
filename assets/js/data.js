@@ -5,7 +5,7 @@
  * precio, administracion, habitaciones, banos, area, parqueaderos, estrato,
  * anio, destacado, portada, galeria, descripcion, caracteristicas, lat, lng.
  */
-window.UMBRAL_DATA = {
+window.TULADO_DATA = {
   zonas: [
     { slug: "el-poblado", nombre: "El Poblado", ciudad: "Medellín", principal: true, imagen: "assets/img/p/edificio-moderno.webp" },
     { slug: "laureles", nombre: "Laureles", ciudad: "Medellín", principal: true, imagen: "assets/img/p/edificio-balcones.webp" },
@@ -35,7 +35,7 @@ window.UMBRAL_DATA = {
 
   propiedades: [
     {
-      id: "UMB-101",
+      id: "TLI-101",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con terraza en Provenza",
@@ -75,7 +75,7 @@ window.UMBRAL_DATA = {
       lng: -75.5683
     },
     {
-      id: "UMB-102",
+      id: "TLI-102",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento reformado cerca del Primer Parque",
@@ -114,7 +114,7 @@ window.UMBRAL_DATA = {
       lng: -75.5937
     },
     {
-      id: "UMB-103",
+      id: "TLI-103",
       operacion: "venta",
       tipo: "Casa",
       titulo: "Casa familiar con patio y estudio",
@@ -152,7 +152,7 @@ window.UMBRAL_DATA = {
       lng: -75.585
     },
     {
-      id: "UMB-104",
+      id: "TLI-104",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con vista a las montañas",
@@ -191,7 +191,7 @@ window.UMBRAL_DATA = {
       lng: -75.615
     },
     {
-      id: "UMB-105",
+      id: "TLI-105",
       operacion: "venta",
       tipo: "Apartaestudio",
       titulo: "Apartaestudio amoblado y luminoso",
@@ -228,7 +228,7 @@ window.UMBRAL_DATA = {
       lng: -75.5974
     },
     {
-      id: "UMB-106",
+      id: "TLI-106",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con balcón y zona de ropa",
@@ -265,7 +265,7 @@ window.UMBRAL_DATA = {
       lng: -75.6
     },
     {
-      id: "UMB-107",
+      id: "TLI-107",
       operacion: "venta",
       tipo: "Casa",
       titulo: "Casa esquinera con parqueadero doble",
@@ -302,7 +302,7 @@ window.UMBRAL_DATA = {
       lng: -75.558
     },
     {
-      id: "UMB-108",
+      id: "TLI-108",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento nuevo cerca del metro",
@@ -341,7 +341,7 @@ window.UMBRAL_DATA = {
       lng: -75.604
     },
     {
-      id: "UMB-109",
+      id: "TLI-109",
       operacion: "venta",
       tipo: "Casa",
       titulo: "Casa campestre con vista al valle",
@@ -380,7 +380,7 @@ window.UMBRAL_DATA = {
       lng: -75.433
     },
     {
-      id: "UMB-110",
+      id: "TLI-110",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con vista al valle",
@@ -419,7 +419,7 @@ window.UMBRAL_DATA = {
       lng: -75.567
     },
     {
-      id: "UMB-111",
+      id: "TLI-111",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con estudio y balcón",
@@ -457,7 +457,7 @@ window.UMBRAL_DATA = {
       lng: -75.57
     },
     {
-      id: "UMB-112",
+      id: "TLI-112",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento remodelado de una alcoba",
@@ -493,7 +493,7 @@ window.UMBRAL_DATA = {
       lng: -75.604
     },
     {
-      id: "UMB-113",
+      id: "TLI-113",
       operacion: "venta",
       tipo: "Casa",
       titulo: "Casa en conjunto con zona verde",
@@ -531,7 +531,7 @@ window.UMBRAL_DATA = {
       lng: -75.612
     },
     {
-      id: "UMB-114",
+      id: "TLI-114",
       operacion: "venta",
       tipo: "Apartamento",
       titulo: "Apartamento con balcón cerca del parque",
@@ -569,7 +569,7 @@ window.UMBRAL_DATA = {
       lng: -75.589
     },
     {
-      id: "UMB-201",
+      id: "TLI-201",
       operacion: "arriendo",
       tipo: "Apartamento",
       titulo: "Apartamento amoblado con vista a la ciudad",
@@ -607,7 +607,7 @@ window.UMBRAL_DATA = {
       lng: -75.566
     },
     {
-      id: "UMB-202",
+      id: "TLI-202",
       operacion: "arriendo",
       tipo: "Apartamento",
       titulo: "Apartamento con balcón en Laureles",
@@ -644,7 +644,7 @@ window.UMBRAL_DATA = {
       lng: -75.59
     },
     {
-      id: "UMB-203",
+      id: "TLI-203",
       operacion: "arriendo",
       tipo: "Apartaestudio",
       titulo: "Apartaestudio independiente con entrada propia",
@@ -678,7 +678,7 @@ window.UMBRAL_DATA = {
       lng: -75.583
     },
     {
-      id: "UMB-204",
+      id: "TLI-204",
       operacion: "arriendo",
       tipo: "Casa",
       titulo: "Casa con patio cerca del parque principal",
@@ -715,7 +715,7 @@ window.UMBRAL_DATA = {
       lng: -75.617
     },
     {
-      id: "UMB-205",
+      id: "TLI-205",
       operacion: "arriendo",
       tipo: "Apartamento",
       titulo: "Apartamento familiar cerca de vías principales",
@@ -752,7 +752,7 @@ window.UMBRAL_DATA = {
       lng: -75.596
     },
     {
-      id: "UMB-206",
+      id: "TLI-206",
       operacion: "arriendo",
       tipo: "Apartamento",
       titulo: "Apartamento nuevo con zona social",
