@@ -1,0 +1,6 @@
+.tree.json
+umbral-sitio-web.zip
+.DS_Store
+Thumbs.db
+node_modules/
+.dev/

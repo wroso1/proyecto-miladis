@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vende o arrienda tu inmueble en Medellín | Umbral</title>
+  <meta name="description" content="Solicita una valoración sin costo de tu inmueble en Medellín y el Oriente Antioqueño. Te acompañamos en la estrategia, las visitas, la negociación y el cierre.">
+  <meta name="theme-color" content="#15213b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vende tu inmueble con Umbral">
+  <meta property="og:description" content="Valoración y acompañamiento de principio a fin.">
+  <meta property="og:image" content="assets/img/portada-medellin.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="vender">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Umbral, ir al inicio">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M16 54V29c0-9.6 7.2-17 16-17s16 7.4 16 17v25h-8V29c0-5.4-3.4-9-8-9s-8 3.6-8 9v25z"/></svg>
+        <span class="brand__text"><span class="brand__name">umbral</span><span class="brand__tag">bienes raíces</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" data-nav="inicio">Inicio</a></li>
+          <li><a href="propiedades.html?operacion=venta" data-nav="comprar">Comprar</a></li>
+          <li><a href="propiedades.html?operacion=arriendo" data-nav="arrendar">Arrendar</a></li>
+          <li><a href="guias.html" data-nav="zonas">Zonas</a></li>
+          <li><a href="vender.html" data-nav="vender">Vender</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--sm header-cta" href="vender.html#solicitud">Valora tu inmueble</a>
+      <button class="nav-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menú">
+        <svg class="icon icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
+      <div class="mobile-nav__links">
+        <a href="index.html" data-nav="inicio">Inicio</a>
+        <a href="propiedades.html?operacion=venta" data-nav="comprar">Comprar</a>
+        <a href="propiedades.html?operacion=arriendo" data-nav="arrendar">Arrendar</a>
+        <a href="guias.html" data-nav="zonas">Zonas</a>
+        <a href="vender.html" data-nav="vender">Vender</a>
+      </div>
+      <a class="btn btn--primary btn--block" href="vender.html#solicitud">Valora tu inmueble</a>
+      <p class="mobile-nav__contact">¿Prefieres hablar? <a data-contact="telefono" href="tel:+576040000000">+57 604 000 0000</a></p>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero" aria-labelledby="vender-hero-title">
+      <div class="page-hero__media">
+        <img src="assets/img/p/casa-atardecer.webp" width="1400" height="1050" alt="Casa moderna iluminada al atardecer" fetchpriority="high">
+      </div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Vender</li>
+          </ol>
+        </nav>
+        <h1 id="vender-hero-title">Vender tu inmueble, en buenas manos.</h1>
+        <p class="page-hero__sub">Te acompañamos desde la valoración hasta la entrega, con un plan claro y tiempos acordados contigo.</p>
+      </div>
+    </section>
+
+    <section class="vender-page">
+      <div class="container vender-grid">
+        <div class="contact-form-card" id="solicitud">
+          <h2>Cuéntanos de tu inmueble</h2>
+          <p class="contact-form-card__text">Completa tus datos y te contactamos para coordinar la valoración.</p>
+          <form class="js-lead-form" data-tipo="vender" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="v-nombre">Nombre</label>
+                <input id="v-nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+              </div>
+              <div class="field">
+                <label for="v-telefono">Teléfono</label>
+                <input id="v-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Ej. 300 123 4567">
+              </div>
+              <div class="field">
+                <label for="v-correo">Correo (opcional)</label>
+                <input id="v-correo" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+              </div>
+              <div class="field">
+                <label for="v-tipo">Tipo de inmueble</label>
+                <div class="select-wrap">
+                  <select id="v-tipo" name="tipo" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="Apartamento">Apartamento</option>
+                    <option value="Apartaestudio">Apartaestudio</option>
+                    <option value="Casa">Casa</option>
+                    <option value="Lote">Lote</option>
+                    <option value="Oficina">Oficina</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                  <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+              <div class="field">
+                <label for="v-zona">Zona o municipio</label>
+                <input id="v-zona" name="zona" type="text" required placeholder="Ej. Laureles, Envigado">
+              </div>
+              <div class="field">
+                <label for="v-operacion">Quiero</label>
+                <div class="select-wrap">
+                  <select id="v-operacion" name="operacion" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="Vender">Vender</option>
+                    <option value="Arrendar">Arrendar</option>
+                    <option value="Vender o arrendar">Evaluar ambas opciones</option>
+                  </select>
+                  <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+              <div class="field field--full">
+                <label for="v-precio">Precio esperado (opcional)</label>
+                <input id="v-precio" name="precio" type="text" inputmode="numeric" placeholder="Ej. $ 600.000.000">
+              </div>
+              <div class="field field--full">
+                <label for="v-mensaje">Cuéntanos un poco más (opcional)</label>
+                <textarea id="v-mensaje" name="mensaje" rows="4" placeholder="Área aproximada, número de habitaciones, si está arrendado o desocupado..."></textarea>
+              </div>
+            </div>
+            <div class="honeypot" aria-hidden="true"><label>No completar<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="checkbox-field" for="v-autorizacion">
+              <input id="v-autorizacion" name="autorizacion" type="checkbox" value="acepto" required>
+              <span>Autorizo a Umbral para tratar mis datos personales con el fin de responder a esta solicitud.</span>
+            </label>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Solicitar valoración</button>
+            <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1" hidden></p>
+            <p class="form-note">Usaremos tus datos solo para responder a tu solicitud. Si prefieres hablar, escríbenos al <a class="text-link" data-contact="telefono" href="tel:+576040000000">+57 604 000 0000</a>.</p>
+          </form>
+        </div>
+
+        <div class="vender-info" id="proceso">
+          <h2>Así de simple</h2>
+          <p>Cuatro pasos claros, sin letra menuda. Tú decides en cada etapa.</p>
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="step__title">Cuéntanos de tu inmueble</h3>
+                <p class="step__text">Completa el formulario o llámanos. Escuchamos tus tiempos y expectativas.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="step__title">Valoración y estrategia</h3>
+                <p class="step__text">Revisamos tu zona, tu inmueble y el mercado para proponer un precio y un plan de difusión.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="step__title">Visitas y negociación</h3>
+                <p class="step__text">Coordinamos las visitas, filtramos interesados y negociamos las condiciones contigo.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">4</span>
+              <div>
+                <h3 class="step__title">Cierre y entrega</h3>
+                <p class="step__text">Acompañamos la promesa, los trámites y la entrega hasta el final.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="vender-contact">
+            <p>¿Prefieres que hablemos primero?</p>
+            <div class="vender-contact__row">
+              <a data-contact="telefono" href="tel:+576040000000">+57 604 000 0000</a>
+              <a data-contact="correo" href="mailto:contacto@umbral.co">contacto@umbral.co</a>
+            </div>
+          </div>
+          <noscript>
+            <p class="noscript-note">Para enviar el formulario necesitas activar JavaScript. También puedes escribirnos por correo o teléfono.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="preguntas" aria-labelledby="faq-titulo">
+      <div class="container">
+        <div class="faq">
+          <div class="section-head">
+            <div class="section-head__text">
+              <h2 id="faq-titulo">Preguntas frecuentes</h2>
+              <p>Lo que más nos preguntan antes de vender o arrendar.</p>
+            </div>
+          </div>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary>¿La valoración tiene algún costo?<span class="faq__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <p class="faq__answer">La valoración inicial es sin costo y sin compromiso. Las condiciones de la comisión se acuerdan por escrito antes de publicar tu inmueble.</p>
+            </details>
+            <details class="faq__item">
+              <summary>¿Qué documentos necesito para vender?<span class="faq__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <p class="faq__answer">Certificado de tradición y libertad, cédula y los soportes de administración o impuesto predial, según el caso. Te orientamos con la lista completa y revisamos cada documento contigo.</p>
+            </details>
+            <details class="faq__item">
+              <summary>¿Puedo vender si mi inmueble tiene hipoteca?<span class="faq__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <p class="faq__answer">Sí. En la mayoría de los casos la hipoteca se salda con parte del pago y se tramita la cancelación ante el banco. Te explicamos cómo se resuelve en tu caso.</p>
+            </details>
+            <details class="faq__item">
+              <summary>¿También puedo entregar mi inmueble en arriendo?<span class="faq__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <p class="faq__answer">Sí. En el formulario puedes elegir la opción de arrendar; te contactamos para explicarte cómo funciona el proceso y las alternativas de administración.</p>
+            </details>
+            <details class="faq__item">
+              <summary>¿Atienden inmuebles fuera de Medellín?<span class="faq__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <p class="faq__answer">Trabajamos en Medellín y en municipios del Oriente Antioqueño. Cuéntanos dónde está tu inmueble y te confirmamos si tu zona está dentro de nuestra área de atención.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2>¿Hablamos de tu próximo inmueble?</h2>
+        <div class="footer-cta__actions">
+          <a class="btn btn--primary" href="vender.html#solicitud">Vender mi inmueble</a>
+          <a class="btn btn--ghost" href="propiedades.html">Ver propiedades</a>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Umbral, ir al inicio">
+            <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M16 54V29c0-9.6 7.2-17 16-17s16 7.4 16 17v25h-8V29c0-5.4-3.4-9-8-9s-8 3.6-8 9v25z"/></svg>
+            <span class="brand__text"><span class="brand__name">umbral</span><span class="brand__tag">bienes raíces</span></span>
+          </a>
+          <p class="footer-brand__desc">Compra, venta y arriendo de inmuebles en Medellín y el Oriente Antioqueño, con acompañamiento de principio a fin.</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Explora</h3>
+          <ul class="footer-links">
+            <li><a href="propiedades.html?operacion=venta">Inmuebles en venta</a></li>
+            <li><a href="propiedades.html?operacion=arriendo">Inmuebles en arriendo</a></li>
+            <li><a href="guias.html">Guía de zonas</a></li>
+            <li><a href="propiedades.html">Todos los inmuebles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Acompañamiento</h3>
+          <ul class="footer-links">
+            <li><a href="vender.html#solicitud">Valoración de inmuebles</a></li>
+            <li><a href="vender.html#proceso">Cómo vendemos</a></li>
+            <li><a href="vender.html#preguntas">Preguntas frecuentes</a></li>
+            <li><a href="creditos.html">Créditos de imágenes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Contacto</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2c0 8.8 7.2 16 16 16a2 2 0 0 0 2-2v-3l-4-2-2 2a13 13 0 0 1-7-7l2-2-2-4Z"/></svg>
+              <a data-contact="telefono" href="tel:+576040000000">+57 604 000 0000</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <a data-contact="correo" href="mailto:contacto@umbral.co">contacto@umbral.co</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6.5-5.5 6.5-10.3a6.5 6.5 0 1 0-13 0C5.5 15.5 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.2"/></svg>
+              <span>Medellín, Antioquia</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-anio>2026</span> Umbral. Todos los derechos reservados.</p>
+        <p><a href="creditos.html">Fotografías de Unsplash y Pexels</a></p>
+      </div>
+      <p class="footer-demo" data-demo>Contenido de demostración: los inmuebles, precios y fotografías son de referencia.</p>
+    </div>
+  </footer>
+</body>
+</html>
