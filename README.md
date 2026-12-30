@@ -128,4 +128,4 @@ Se probaron con un DOM automatizado (jsdom): carga de las seis páginas, destaca
 
 ## Créditos
 
-Ver `creditos.html` o consultar el pie de página. Las fotografías de portada, ciudad, inmuebles y zonas provienen de Unsplash y Pexels y se usaron bajo sus licencias libres. Las tipografías son Inter y Plus Jakarta Sans, bajo SIL Open Font License. Los iconos son SVG propios. El logotipo y la identidad visual de Tu Lado Inmobiliario fueron suministrados por el propietario del proyecto.
+Ver `creditos.html` o consultar el pie de página. Las fotografías de portada, ciudad, inmuebles y zonas provienen de Unsplash y Pexels y se usaron bajo sus licencias libres. La fotografía de familia de la portada es de MART PRODUCTION en Pexels (foto 7414948). Las tipografías son Inter y Plus Jakarta Sans, bajo SIL Open Font License. Los iconos son SVG propios. El logotipo y la identidad visual de Tu Lado Inmobiliario fueron suministrados por el propietario del proyecto.

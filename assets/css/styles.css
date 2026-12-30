@@ -570,6 +570,10 @@ ol {
   max-width: 40rem;
 }
 
+.hero__family {
+  display: none;
+}
+
 .hero__media {
   grid-area: media;
   position: relative;
@@ -3011,6 +3015,41 @@ ol {
 }
 
 @media (max-width: 560px) {
+  .hero__copy {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 0.95fr);
+    gap: 0.9rem;
+    align-items: center;
+    max-width: none;
+  }
+
+  .hero__copy-text {
+    min-width: 0;
+  }
+
+  .hero__family {
+    display: block;
+  }
+
+  .hero__family img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    background: var(--color-sky-300);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.05rem, 8.6vw, 2.4rem);
+    line-height: 1.04;
+  }
+
+  .hero__sub {
+    margin-top: 0.8rem;
+    font-size: 0.96rem;
+    line-height: 1.5;
+  }
+
   .zones-grid {
     grid-template-columns: 1fr;
   }
