@@ -2822,7 +2822,7 @@ ol {
   }
 
   .hero__media {
-    aspect-ratio: 16 / 9;
+    display: none;
   }
 
   .page-hero__media {
