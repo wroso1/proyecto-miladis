@@ -50,7 +50,7 @@ window.TULADO = {
 
 ### 2. Logotipo y marca
 
-- El logo completo está en `assets/img/logo-tu-lado.jpg` y el recorte que se usa en la cabecera está en `assets/img/logo-tu-lado-header.jpg`.
+- El logo transparente completo está en `assets/img/logo-tu-lado.png` (640×360) y el recorte para la cabecera, sin la bajada «Tu hogar, nuestro compromiso», está en `logo-tu-lado-header.png` (640×276).
 - El favicon y el icono para iOS (`favicon.png` y `apple-touch-icon.png`) se derivaron del icono de la llave del logo.
 - Si cambias el logo, reemplaza esos archivos manteniendo las mismas proporciones y revisa los atributos `width` y `height` de las etiquetas `<img class="brand__logo">` de cada página.
 - El nombre «Tu Lado Inmobiliario» aparece en títulos, metadatos, textos y etiquetas de cada página; no está centralizado en una sola variable. El script `assets/js/main.js` también lo usa en los títulos de las fichas y en los mensajes de formularios.

@@ -4,3 +4,5 @@ tulado-inmobiliario-web.zip
 Thumbs.db
 node_modules/
 .dev/
+.qa/
+.work/

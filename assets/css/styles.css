@@ -91,7 +91,7 @@
   --container: 1240px;
   --gutter: clamp(1.15rem, 4vw, 2.5rem);
   --section-y: clamp(3.75rem, 8vw, 6.25rem);
-  --header-h: 84px;
+  --header-h: 76px;
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -423,8 +423,7 @@ ol {
 
 .brand__logo {
   width: auto;
-  height: 58px;
-  border-radius: 6px;
+  height: 46px;
 }
 
 .main-nav {
@@ -1439,9 +1438,8 @@ ol {
 }
 
 .footer-brand .brand__logo {
-  width: min(100%, 248px);
+  width: min(100%, 210px);
   height: auto;
-  border-radius: 8px;
 }
 
 .footer-brand__desc {
@@ -2918,11 +2916,11 @@ ol {
 
 @media (max-width: 760px) {
   :root {
-    --header-h: 72px;
+    --header-h: 68px;
   }
 
   .brand__logo {
-    height: 52px;
+    height: 40px;
   }
 
   .hero__media img {
