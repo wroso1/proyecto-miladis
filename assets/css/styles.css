@@ -25,20 +25,20 @@
   --color-navy: #12394b;
   --color-navy-soft: #3f5d6d;
   --color-accent: #236a85;
-  --color-accent-strong: #1a546b;
+  --color-accent-strong: #184b5e;
   --color-accent-tint: #e8f6fc;
-  --color-sky-50: #f5fcff;
-  --color-sky-100: #e3f4fb;
-  --color-sky-200: #d2ecf8;
-  --color-sky-300: #b3deee;
+  --color-sky-50: #e7f4fb;
+  --color-sky-100: #b4daed;
+  --color-sky-200: #9acde7;
+  --color-sky-300: #7db8d6;
   --color-deep: #0e2a36;
   --color-paper: #ffffff;
-  --color-mist: #f2fafd;
-  --color-mist-strong: #e4f2fa;
-  --color-line: #d6e9f2;
-  --color-line-strong: #b6d4e2;
-  --color-muted: #486575;
-  --color-muted-soft: #7d97a6;
+  --color-mist: #e9f5fb;
+  --color-mist-strong: #d5eaf5;
+  --color-line: #c8e0ed;
+  --color-line-strong: #a4c7da;
+  --color-muted: #36525f;
+  --color-muted-soft: #688494;
   --color-on-dark: #ffffff;
   --color-on-dark-soft: #d9ecf4;
   --color-focus: #2f6dcf;
@@ -54,7 +54,7 @@
   --color-paper-30: rgba(255, 255, 255, 0.3);
   --color-paper-16: rgba(255, 255, 255, 0.16);
   --color-paper-10: rgba(255, 255, 255, 0.1);
-  --color-header-bg: #e3f4fb;
+  --color-header-bg: #acd5ec;
   --color-accent-ring: rgba(35, 106, 133, 0.22);
   --color-accent-shadow: rgba(26, 84, 107, 0.22);
   --color-backdrop: rgba(7, 30, 41, 0.86);
@@ -428,7 +428,7 @@ ol {
 }
 
 .main-nav a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 .main-nav a:hover::after,
@@ -438,7 +438,7 @@ ol {
 
 .main-nav a[aria-current="page"],
 .main-nav a.is-active {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 .header-cta {
@@ -1439,7 +1439,7 @@ ol {
 }
 
 .footer-links a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 .footer-contact {
@@ -1466,7 +1466,7 @@ ol {
 }
 
 .footer-contact a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 .footer-bottom {
@@ -1487,7 +1487,7 @@ ol {
 }
 
 .footer-bottom a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 .footer-demo {
@@ -1590,7 +1590,7 @@ ol {
 }
 
 .breadcrumbs a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 /* -------------------------------------------------------------------------- */
