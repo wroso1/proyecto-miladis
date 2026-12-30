@@ -378,8 +378,7 @@
   /* Tarjetas                                                           */
   /* ------------------------------------------------------------------ */
 
-  function propertyCard(p, opciones) {
-    const op = opciones || {};
+  function propertyCard(p) {
     const fav = leerFavoritos().indexOf(p.id) >= 0;
     const operacion = p.operacion === "venta" ? "venta" : "arriendo";
     const etiqueta = operacion === "venta" ? "En venta" : "En arriendo";
@@ -388,7 +387,7 @@
       ? '<li title="Parqueaderos">' + icon("car", 17) + '<span class="visually-hidden">Parqueaderos: </span>' + esc(p.parqueaderos) + "</li>"
       : "";
     return (
-      '<article class="property-card' + (op.wide ? " property-card--wide" : "") + '" data-id="' + esc(p.id) + '">' +
+      '<article class="property-card" data-id="' + esc(p.id) + '">' +
         '<div class="property-media">' +
           '<a class="property-media__link" href="propiedad.html?id=' + encodeURIComponent(p.id) + '" aria-label="Ver ' + esc(p.titulo) + '">' +
             '<img src="' + esc(p.portada) + '" alt="' + esc(p.titulo) + '" width="1400" height="1050" loading="lazy">' +
@@ -469,8 +468,8 @@
 
     const grid = document.getElementById("featured-grid");
     if (grid) {
-      const destacados = PROPS.filter(function (p) { return p.destacado; }).slice(0, 5);
-      grid.innerHTML = destacados.map(function (p, i) { return propertyCard(p, { wide: i === 0 }); }).join("");
+      const destacados = PROPS.filter(function (p) { return p.destacado; }).slice(0, 6);
+      grid.innerHTML = destacados.map(function (p) { return propertyCard(p); }).join("");
     }
 
     const zonesGrid = document.getElementById("zones-grid");

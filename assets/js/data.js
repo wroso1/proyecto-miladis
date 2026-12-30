@@ -90,7 +90,7 @@ window.TULADO_DATA = {
       parqueaderos: 1,
       estrato: 5,
       anio: 2012,
-      destacado: false,
+      destacado: true,
       portada: "assets/img/p/apto-sala-roja.webp",
       galeria: [
         "assets/img/p/apto-sala-roja.webp",

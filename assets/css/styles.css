@@ -1066,19 +1066,11 @@ ol {
   box-shadow: var(--shadow-md);
 }
 
-.property-card--wide {
-  grid-column: span 2;
-}
-
 .property-media {
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: clip;
   background: var(--color-mist-strong);
-}
-
-.property-card--wide .property-media {
-  aspect-ratio: 16 / 9;
 }
 
 .property-media__link {
@@ -1200,10 +1192,6 @@ ol {
   letter-spacing: -0.014em;
 }
 
-.property-card--wide .property-title {
-  font-size: clamp(1.1rem, 1.4vw, 1.3rem);
-}
-
 .property-title a {
   color: var(--color-navy);
   transition: color var(--t-fast);
@@ -1221,10 +1209,6 @@ ol {
   font-weight: 800;
   letter-spacing: -0.03em;
   color: var(--color-navy);
-}
-
-.property-card--wide .property-price {
-  font-size: clamp(1.3rem, 1.7vw, 1.55rem);
 }
 
 .property-price__unit {
@@ -2976,14 +2960,6 @@ ol {
 
   .featured-grid {
     grid-template-columns: 1fr;
-  }
-
-  .property-card--wide {
-    grid-column: auto;
-  }
-
-  .property-card--wide .property-media {
-    aspect-ratio: 4 / 3;
   }
 
   .results-grid {

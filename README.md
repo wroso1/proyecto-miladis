@@ -72,7 +72,7 @@ Todo el catálogo vive en ese archivo. Para publicar un inmueble nuevo copia un 
   administracion: 300000,       // 0 si no aplica
   habitaciones: 2, banos: 2, area: 74, parqueaderos: 1,
   estrato: 4, anio: 2015,
-  destacado: true,              // los destacados salen en la portada (máx. 5)
+  destacado: true,              // los destacados salen en la portada (máx. 6)
   portada: "assets/img/p/mi-foto.webp",
   galeria: ["assets/img/p/mi-foto.webp", "assets/img/p/otra.webp"],
   descripcion: "Dos frases claras sobre el inmueble.",
@@ -82,7 +82,7 @@ Todo el catálogo vive en ese archivo. Para publicar un inmueble nuevo copia un 
 ```
 
 - Las imágenes van en `assets/img/p/`. Se recomienda 4:3 (por ejemplo 1400 × 1050 px) y formato WebP o JPG. La portada y la galería pueden repetir fotos entre inmuebles si quieres empezar rápido.
-- `destacado: true` en más de cinco inmuebles no muestra más de cinco en la portada.
+- `destacado: true` en más de seis inmuebles no muestra más de seis en la portada.
 - `zonas`: cada zona tiene `slug`, `nombre`, `ciudad`, `principal` (las cuatro primeras de la portada) e `imagen`.
 - Los rangos del filtro de precio están en `rangosPrecio`. Si tus precios son más altos, agrega o ajusta rangos allí.
 - Después de editar, comprueba que no falten comas ni llaves: `node --check assets/js/data.js` (opcional).
