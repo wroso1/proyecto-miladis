@@ -1407,7 +1407,7 @@ ol {
 }
 
 .footer-brand .brand__logo {
-  width: min(100%, 210px);
+  width: min(100%, 300px);
   height: auto;
 }
 
